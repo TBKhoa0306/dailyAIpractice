@@ -4,12 +4,14 @@ tmp = window_size
 list_of_x = [] 
 list_of_y = [] 
 
-# Create X and Y by using for loop + slicing
-# for i in range(len(series)):
-#     if len(list_of_x) < tmp:
-#         list_of_x.append(series[i:window_size])
-#         window_size += 1
-#         list_of_y.extend(series[window_size - 1 : window_size + 1 : 2])
+"""
+Create X and Y by using for loop + slicing
+for i in range(len(series)):
+    if len(list_of_x) < tmp:
+        list_of_x.append(series[i:window_size])
+        window_size += 1
+        list_of_y.extend(series[window_size - 1 : window_size + 1 : 2])
+"""
 
 # Create X and Y by using only slicing
 num_samples = len(series) - window_size

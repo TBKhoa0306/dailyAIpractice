@@ -16,12 +16,14 @@ transpose_matrix = [[matrix[i][j] for i in range(number_of_row)] for j in range(
 print("Sum of the main diagonal: ", sum_main_diagonal)
 print("The transposition matrix: ", transpose_matrix)
 
-#WAY 2: 
-# result_matrix = []
-# for i in range(number_of_row):
-#     tmp_matrix = []
-#     for j in range(number_of_col):
-#         tmp_matrix.append(matrix[j][i])
-#     result_matrix.append(tmp_matrix)
+"""
+WAY 2: 
+result_matrix = []
+for i in range(number_of_row):
+    tmp_matrix = []
+    for j in range(number_of_col):
+        tmp_matrix.append(matrix[j][i])
+    result_matrix.append(tmp_matrix)
 
-# print(result_matrix)
+print(result_matrix)
+"""

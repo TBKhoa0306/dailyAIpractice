@@ -17,12 +17,14 @@ for log in logs:
 
     tmp = grouped_logs[model_name].append(log["val_loss"])
 
-# Calculate the average of value_loss
-# WAY 1: using for loop 
-# avg_loss = dict()
-# avg_loss = grouped_logs.copy()
-# for i in avg_loss:
-#     avg_loss[i] = round(sum(avg_loss[i]) / len(avg_loss[i]) , 4)
+"""
+Calculate the average of value_loss
+WAY 1: using for loop 
+avg_loss = dict()
+avg_loss = grouped_logs.copy()
+for i in avg_loss:
+    avg_loss[i] = round(sum(avg_loss[i]) / len(avg_loss[i]) , 4)
+"""
 
 # WAY 2: using dict comprehension
 avg_loss = {
