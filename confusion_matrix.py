@@ -26,7 +26,7 @@ for i in range(len(y_true)):
 
 # Calculate recall class 
 recall_class = {
-   c : round(matrix[c][c] / sum(matrix[c].values()) , 2 )
+   c : round(matrix[c][c] / sum(matrix[c].values()) , 2)
    for c in matrix
 }
 
